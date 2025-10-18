@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "system.h": "c",
+        "mm.h": "c",
+        "unistd.h": "c"
+    }
+}
